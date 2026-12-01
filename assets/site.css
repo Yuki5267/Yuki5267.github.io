@@ -64,7 +64,7 @@ ul{margin:0;padding:0;list-style:none}
 .wordmark{--size:min(calc((100vw - 2 * var(--m)) / 2.64), 58vh);font:400 var(--size)/.72 var(--display);letter-spacing:-.035em;text-transform:uppercase;color:var(--ink);margin:0 0 0 -.03em;padding-top:.06em;white-space:nowrap;position:relative;z-index:2}
 @media (min-width:1800px){.wordmark{--size:min(calc((1760px - 2 * var(--m)) / 2.64), 58vh)}}
 .wordmark .l{display:inline-block;will-change:auto}
-.hero-body{position:relative;margin-top:clamp(-34px,-2.4vw,-12px)}
+.hero-body{position:relative;margin-top:8px}
 .hero-copy{grid-column:1 / span 6;padding-top:clamp(28px,3.4vw,52px);position:relative;z-index:3}
 .hello{font:400 var(--s2)/1.05 var(--display);letter-spacing:-.02em;margin-bottom:.45em}
 .hello span{color:var(--cobalt)}
