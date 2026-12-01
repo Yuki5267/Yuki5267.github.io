@@ -1,90 +1,64 @@
-<a href="https://jekyll-themes.com">
-<img src="https://img.shields.io/badge/featured%20on-JT-red.svg" height="20" alt="Jekyll Themes Shield" >
-</a>
+# Qi You — personal site
 
-# Orbit
-> This theme is designed by Xiaoying Riley at [3rd Wave Media](http://themes.3rdwavemedia.com/).
-> Visit [her website](http://themes.3rdwavemedia.com/) for more themes.
+Static site for <https://yuki5267.github.io/>. No framework, no trackers, no runtime dependencies.
+Everything you read on the site comes from **one file**: [`content/site.json`](content/site.json).
 
-I have made this into a Jekyll Theme. Checkout the live demo [here](https://online-cv.webjeda.com).
-
-<table>
-  <tr>
-    <th>Desktop</th>
-    <th>Mobile</th>
-  </tr>
-  <tr>
-    <td>
-        <img src="https://online-cv.webjeda.com/assets/images/desktop.png?raw=true" width="600"/>
-    </td>
-    <td>
-        <img src="https://online-cv.webjeda.com/assets/images/mobile.png?raw=true" width="250"/>
-    </td>
-  </tr>
-</table>
-
-## Installation
-
-* [Fork](https://github.com/sharu725/online-cv/fork) the repository;
-* Go to settings and set master branch as Github Pages source;
-* Your new site should be ready at `https://<username>.github.io/online-cv/`;
-* Printable version of the site can be found at `https://<username>.github.io/online-cv/print`. Use a third party link https://pdflayer.com/, https://www.web2pdfconvert.com/ etc to get the printable PDF.
-
-Change all the details from one place: `_data/data.yml`.
-
-### To preview/edit locally with docker
-
-```sh
-docker-compose up
+```
+content/site.json   ← all facts and copy (edit this)
+src/styles.css      ← the visual system
+src/main.js         ← small enhancements (site works without it)
+tools/build.mjs     ← renders the pages (Node 18+, zero dependencies)
+tools/verify.mjs    ← link, alt-text and "must never appear" checks
+assets/             ← generated CSS/JS copies, fonts, optimized images
+index.html, print/, <case-slug>/   ← generated output, committed so GitHub Pages can serve it as-is
 ```
 
-*docker-compose.yml* file is used to create a container that is reachable under <http://localhost:4000>.
-Changes *_data/data.yml* will be visible after a while.
+`.nojekyll` is present, so GitHub Pages serves the files as they are. The previous Jekyll "Orbit" résumé theme was removed
+(its licence required a footer credit; nothing from it remains). The old version is preserved on branch `legacy-backup`.
 
-### Local machine
-
-* Get the repo into your machine 
+## Edit → build → check
 
 ```bash
-git clone https://github.com/sharu725/online-cv.git
+node tools/build.mjs      # regenerates every page into the repo root
+node tools/verify.mjs     # must print "OK"
+git diff                  # review, then commit
 ```
 
-* Install required ruby gems
+Preview locally with any static server, e.g. `npx serve .` or `python3 -m http.server`.
 
-```bash
-bundle install
-```
+## Common changes
 
-* Serve the site locally
+**Edit a job or degree** — `experience[]` / `education[]` in `content/site.json`. `details` is what shows when "Details" is opened on the
+site; `resumeDetails` is the longer wording used on the printable `/print/` résumé.
 
-```bash
-bundle exec jekyll serve
-```
+**Edit or add a work case** — `work[]`. Each entry needs `slug` (becomes the URL `/<slug>/`), `title`, `kicker`, `summary`, `proof[]`
+(short evidence lines shown on the homepage row), plus `context`, `role`, `actions[]`, `outcome`, `skills[]` for the case page.
+Only state numbers you can support. Existing URLs: `/marketing-infrastructure/`, `/owned-media/`, `/tradeshow-expo/`, `/forum-events/`.
 
-* Navigate to `http://localhost:4000`
+**Social links / contact** — `site.email` and `contact.elsewhere[]`. An item with `url` becomes a link; an item with `"copy": true` and no `url`
+shows a copy button (used for Xiaohongshu because no profile URL has been verified). Instagram also appears in `interests.photography.instagram`.
 
+**Add one future creative project** — append to `interests.games.items[]`:
+`{ "title": "…", "desc": "…", "why": "…", "url": "https://…" }` (`url` and `note` are optional). Do not add a link you haven't opened.
 
-## Skins
+**Hero photo** — replace the files in `assets/img/` and update `hero.photo` (`src`, `srcset`, `width`, `height`, `alt`, `objectPosition`).
+The crop is done in CSS (`.hero-photo img` in `src/styles.css`); adjust `transform-origin` there to re-centre it.
 
-There are 6 color schemes available:
+**Photography gallery** — `interests.photography.gallery[]`. Each item has `"approved": false` by default. The public build skips every item that isn't approved. Set `"approved": true` for a photo only after the person in it has agreed to publication, and put web-optimized,
+metadata-free copies in `assets/photography/` (point `thumb`/`full` there). Once at least one item is approved the build adds `/photography/`
+(grid + keyboard-accessible lightbox) and the homepage preview links to it.
+To review unapproved photos privately: put copies in `private/` (git-ignored), then `node tools/build.mjs --private --out /tmp/preview` and serve `/tmp/preview`. Never commit that output.
 
-| Blue | Turquoise | Green |
-|---------|---------|---------|
-| <img src="https://online-cv.webjeda.com/assets/images/blue.jpg" width="300"/> | <img src="https://online-cv.webjeda.com/assets/images/turquoise.jpg" width="300"/> | <img src="https://online-cv.webjeda.com/assets/images/green.jpg" width="300"/> |
+**Colours, type, spacing** — variables at the top of `src/styles.css` (`--paper`, `--ink`, `--cobalt`, `--tomato`, `--mist`).
 
-| Berry | Orange | Ceramic |
-|---------|---------|---------|
-| <img src="https://online-cv.webjeda.com/assets/images/berry.jpg" width="300"/> | <img src="https://online-cv.webjeda.com/assets/images/orange.jpg" width="300"/> | <img src="https://online-cv.webjeda.com/assets/images/ceramic.jpg" width="300"/> |
+## Rules this site follows
 
-## Credits
+- Real text everywhere (no text baked into images); one `h1` per page; every image has `alt`, `width`, `height`.
+- No analytics, cookies, third-party fonts or embeds. Fonts are self-hosted subsets of Archivo Black and DM Sans (SIL OFL; licences in `assets/fonts/`).
+- Motion is transform/opacity only, runs once per browser session, and is disabled for `prefers-reduced-motion`.
+- Location is shown only as "New York area".
 
-Thanks to [Nelson Estevão](https://github.com/nelsonmestevao) for all the [contributions](https://github.com/sharu725/online-cv/commits?author=nelsonmestevao).
+## Deploying
 
-Thanks to [t-h-e(sfrost)](https://github.com/t-h-e) for all the [contributions](https://github.com/sharu725/online-cv/commits?author=t-h-e).
-
-Check out for more themes: [**Jekyll Themes**](http://jekyll-themes.com).
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=sharu725/online-cv&type=Date)](https://star-history.com/#sharu725/online-cv&Date)
-
+Nothing here publishes itself. When you approve the branch, merge it to `master` (or whichever branch Settings → Pages points at) and Pages will serve it.
+To go back: reset `master` to the `legacy-backup` branch's commit.

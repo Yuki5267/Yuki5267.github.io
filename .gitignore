@@ -3,3 +3,7 @@ _site/
 .sass-cache/
 .jekyll-metadata
 .jekyll-cache
+
+# Private preview images (portraits of other people, pending permission)
+private/
+node_modules/

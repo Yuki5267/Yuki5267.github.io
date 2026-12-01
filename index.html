@@ -1,153 +1,271 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Qi You portfolio - marketing communications professional with experience in B2B marketing, content operations, sales enablement, owned media, and event marketing.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
-  <title>Qi You | Marketing Communications Portfolio</title>
-  <style>
-    :root{
-      --bg:#fbfaf7; --surface:#ffffff; --surface-2:#f3f0ea; --text:#182230; --muted:#667085; --muted-2:#8a94a6;
-      --brand:#2f6f73; --brand-2:#d9845f; --brand-light:#e7f1ef; --line:#e6e0d8;
-      --shadow:0 20px 45px rgba(24,34,48,.08); --radius:24px; --radius-sm:16px; --container:1120px;
-    }
-    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65} a{color:inherit;text-decoration:none} img{max-width:100%} ul{list-style:none}.container{width:min(var(--container),calc(100% - 40px));margin:0 auto}.section{padding:92px 0}.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:12px}.section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.05em;margin-bottom:14px}.section-subtitle{color:var(--muted);max-width:760px;font-size:1.02rem}.nav{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,224,216,.75)}.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;letter-spacing:-.04em;font-size:1.1rem}.logo span{color:var(--brand)}.nav-links{display:flex;gap:24px;align-items:center;color:var(--muted);font-weight:600;font-size:.92rem}.nav-links a:hover{color:var(--brand)}.nav-cta{background:var(--text);color:#fff;padding:10px 16px;border-radius:999px}.nav-toggle{display:none;border:0;background:transparent;font-size:1.8rem;color:var(--text)}.hero{padding:92px 0 58px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:-240px -160px auto auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--brand-light),transparent 68%);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:50px;align-items:center}.hero h1{font-size:clamp(3.05rem,7vw,6.2rem);letter-spacing:-.075em;line-height:.94;margin:16px 0 22px}.hero h1 span{color:var(--brand)}.hero-copy{font-size:1.18rem;color:var(--muted);max-width:760px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border-radius:999px;font-weight:750;border:1px solid var(--line);background:var(--surface);box-shadow:0 8px 22px rgba(24,34,48,.06)}.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}.btn:hover{transform:translateY(-1px);transition:.2s}.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}.profile-photo{width:172px;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block;margin:0 auto 22px;border:6px solid var(--brand-light);box-shadow:0 16px 34px rgba(24,34,48,.14)}.hero-card h2{font-size:1.2rem;letter-spacing:-.03em;margin-bottom:18px}.focus-list{display:grid;gap:12px}.focus-list li{display:flex;gap:10px;align-items:flex-start;color:var(--muted)}.focus-list i{color:var(--brand);font-size:1.2rem;margin-top:1px}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.chip{background:var(--brand-light);color:#2b5d60;border:1px solid #d3e6e2;border-radius:999px;padding:8px 12px;font-size:.88rem;font-weight:700}.stats{padding:28px 0 76px}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:22px;box-shadow:0 14px 30px rgba(24,34,48,.05)}.stat strong{display:block;font-size:2rem;letter-spacing:-.05em;color:var(--brand)}.stat span{color:var(--muted);font-size:.92rem}.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}.panel h3{font-size:1.3rem;letter-spacing:-.035em;margin-bottom:12px}.panel p{color:var(--muted)}.value-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.value-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:22px}.value-card i{font-size:1.7rem;color:var(--brand)}.value-card h3{font-size:1.05rem;margin:8px 0 8px}.value-card p{color:var(--muted);font-size:.94rem}.timeline{display:grid;gap:18px}.timeline-item{display:grid;grid-template-columns:170px 1fr;gap:22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:24px}.time{color:var(--brand);font-weight:800;font-size:.9rem}.timeline-item h3{font-size:1.15rem;letter-spacing:-.03em}.company{color:var(--muted);font-weight:700;margin-bottom:10px}.timeline-item ul{list-style:disc;padding-left:18px;color:var(--muted)}.timeline-item li{margin:6px 0}.case-grid{display:grid;gap:22px;margin-top:34px}.case{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}.case-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:22px}.case-number{color:var(--brand-2);font-weight:800}.case h3{font-size:1.45rem;letter-spacing:-.04em}.case-tag{display:inline-flex;background:#fff2ea;color:#8e4f35;border:1px solid #f3d1bf;border-radius:999px;padding:7px 11px;font-size:.8rem;font-weight:800;white-space:nowrap}.case-cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}.case-cols h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;color:var(--brand);margin-bottom:8px}.case-cols p,.case-cols li{color:var(--muted);font-size:.94rem}.case-cols ul{list-style:disc;padding-left:18px}.skills-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}.skill-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}.skill-box h3{font-size:1.18rem;margin-bottom:16px}.skill-tags{display:flex;flex-wrap:wrap;gap:10px}.skill-tags span{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:8px 11px;color:var(--muted);font-weight:650;font-size:.88rem}.education-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}.edu{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:24px}.edu h3{font-size:1.08rem}.edu p{color:var(--muted);margin-top:6px}.cta{background:var(--text);color:#fff;border-radius:var(--radius);padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}.cta h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.08;letter-spacing:-.05em}.cta p{color:#d0d5dd;margin-top:14px}.contact-card{background:#fff;color:var(--text);border-radius:20px;padding:24px}.contact-line{display:flex;gap:12px;align-items:center;margin:14px 0;color:var(--muted);font-weight:700}.contact-line i{color:var(--brand);font-size:1.35rem}.footer{padding:36px 0;color:var(--muted);text-align:center;border-top:1px solid var(--line)}.top{position:fixed;right:18px;bottom:18px;background:var(--brand);color:#fff;width:44px;height:44px;border-radius:999px;display:grid;place-items:center;box-shadow:var(--shadow)}
-    @media(max-width:860px){.nav-links{display:none;position:absolute;left:20px;right:20px;top:78px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.nav-toggle{display:block}.hero-grid,.split,.cta{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}.case-head{display:block}.case-tag{margin-top:12px}.case-cols,.skills-wrap,.education-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr}.hero{padding-top:58px}.section{padding:70px 0}.value-grid{grid-template-columns:1fr}}
-    @media(max-width:520px){.container{width:min(100% - 28px,var(--container))}.stats-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column}.btn{justify-content:center}.hero h1{font-size:3rem}.case,.panel,.cta{padding:24px}.case-cols{gap:16px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qi You (Yuki) · Marketing &amp; Communications</title>
+<meta name="description" content="Qi You (Yuki) is a marketing communications professional with an M.S. in Integrated Marketing from NYU and experience in B2B marketing, content, events and sales enablement. New York area.">
+<link rel="canonical" href="https://yuki5267.github.io/">
+<meta name="theme-color" content="#F5F3ED">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Qi You">
+<meta property="og:title" content="Qi You (Yuki) · Marketing &amp; Communications">
+<meta property="og:description" content="Qi You (Yuki) is a marketing communications professional with an M.S. in Integrated Marketing from NYU and experience in B2B marketing, content, events and sales enablement. New York area.">
+<meta property="og:url" content="https://yuki5267.github.io/">
+<meta property="og:image" content="https://yuki5267.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YUKI in large letters beside a portrait of Qi You">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="preload" href="assets/fonts/archivo-black-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/dm-sans-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("yuki-settled")){document.documentElement.className+=" settle";sessionStorage.setItem("yuki-settled","1")}}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qi You","alternateName":["Yuki","游淇"],"url":"https://yuki5267.github.io","alumniOf":{"@type":"CollegeOrUniversity","name":"New York University"},"sameAs":["https://www.instagram.com/akiii_studios/"]}</script>
 </head>
-<body>
-  <header class="nav">
-    <div class="nav-inner container">
-      <a class="logo" href="#home">Qi <span>You</span></a>
-      <button class="nav-toggle" aria-label="Open navigation" id="navToggle"><i class="uil uil-apps"></i></button>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact" class="nav-cta">Contact</a>
-      </nav>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Qi You, home">Qi You</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="resume-link" href="print/">Résumé</a>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-name">
+  <div class="wrap">
+    <p class="hero-kicker"><span><span class="mark">Qi You</span> · <span lang="zh-Hans">游淇</span></span><span class="kk-mid">Marketing &amp; communications</span><span>New York area</span></p>
+    <h1 class="wordmark" id="hero-name" aria-label="Yuki (Qi You)"><span class="l" style="--i:0">Y</span><span class="l" style="--i:1">U</span><span class="l off" style="--i:2">K</span><span class="l" style="--i:3">I</span></h1>
+    <div class="hero-body grid">
+      <div class="hero-copy">
+        <p class="hello">Hi, I’m Yuki. <span>(Qi You)</span></p>
+        <p class="hero-intro">My background is in marketing and communications. I like figuring out what makes people <span class="scribble">pay attention</span> — and what makes an idea worth sharing.</p>
+        <p class="hero-meta">NYU Integrated Marketing · New York area</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#work">View my work <span class="arr" aria-hidden="true">↓</span></a>
+          <a class="btn" href="print/">Résumé</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <details class="sidenote">
+          <summary><span class="ast" aria-hidden="true">*</span><span class="lbl">A side note</span></summary>
+          <p>Occasionally found behind a camera or down an internet rabbit hole.</p>
+        </details>
+        <p class="margin-note" aria-hidden="true"><span>too many ideas</span>
+          <svg viewBox="0 0 64 48" fill="none" stroke="#D24B3B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 40 C 14 44, 36 40, 46 16"/><path d="M36 20 L 47 13 L 52 26"/></svg></p>
+      </div>
+      <figure class="hero-photo">
+        <span class="block" aria-hidden="true"></span>
+        <div class="frame"><picture>
+        <source type="image/webp" srcset="assets/img/yuki-hero-540.webp 540w, assets/img/yuki-hero-820.webp 820w, assets/img/yuki-hero-1079.webp 1079w" sizes="(max-width: 760px) 80vw, 30vw">
+        <img src="assets/img/yuki-hero-820.jpg" alt="Yuki, in a black beret and scarf, playfully holding up her two braids in front of a sunlit brick-and-tile building, with a blue sky behind." width="1079" height="1471" fetchpriority="high" decoding="async" style="object-position:50% 88%">
+      </picture></div>
+      </figure>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-grid container">
-        <div>
-          <div class="eyebrow">Marketing Communications • B2B • Content • Events</div>
-          <h1>Turning complex information into <span>clear marketing.</span></h1>
-          <p class="hero-copy">Marketing communications professional with an M.S. in Integrated Marketing from New York University and hands-on experience across B2B marketing, content operations, sales enablement, owned media, and event marketing.</p>
-          <div class="chips"><span class="chip">Marketing Communications</span><span class="chip">B2B Marketing</span><span class="chip">Content Marketing</span><span class="chip">Sales Enablement</span><span class="chip">Event Marketing</span><span class="chip">English / Mandarin</span></div>
-          <div class="hero-actions">
-            <a class="btn primary" href="#experience">View experience <i class="uil uil-arrow-right"></i></a>
-            <a class="btn" href="mailto:yukiu77@163.com">Email me <i class="uil uil-envelope"></i></a>
-          </div>
+<section class="section about" id="about" aria-labelledby="about-h">
+  <div class="wrap grid">
+    <div class="sec-head"><p class="eyebrow"><span class="ast" aria-hidden="true">*</span>The short version</p><h2 class="big" id="about-h">About</h2></div>
+    <div class="about-text">
+      <p>I studied integrated marketing at NYU and have worked across content, B2B communications and events, in Shanghai and in New York. Most of it comes down to the practical work of turning complicated information into something people can actually understand: a product one-pager, a WeChat article, a booth that explains itself.</p>
+      <p>I’m interested in how people respond to messages, brands and experiences, and I work comfortably in Mandarin and English. Outside of work I used to take portraits on a Fujifilm, and I still like following an idea far enough to see what it becomes. This site is a small collection of both.</p>
+      <dl class="facts"><div><dt>Languages</dt><dd>Mandarin Chinese (native), English (professional working proficiency)</dd></div><div><dt>Focus</dt><dd>B2B communications, content, events, product messaging, sales enablement</dd></div><div><dt>Based</dt><dd>New York area</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow"><span class="ast" aria-hidden="true">*</span>The main story</p><h2 class="big" id="work-h">Work</h2></div>
+    <div class="stack"><h3 class="sub">Experience <span>Most recent first</span></h3>
+      <article class="row">
+        <p class="when"><time>Nov 2024</time> – <time>Jul 2025</time></p>
+        <div class="who">
+          <h4>Marketing Specialist</h4>
+          <p class="org">ShareE Co., Ltd.<small>Shanghai, China</small></p>
         </div>
-        <aside class="hero-card">
-          <img class="profile-photo" src="assets/img/1.jpg" alt="Qi You portrait">
-          <h2>Target roles</h2>
-          <ul class="focus-list">
-            <li><i class="uil uil-check-circle"></i><span>Marketing Communications Specialist</span></li>
-            <li><i class="uil uil-check-circle"></i><span>Content Marketing Specialist</span></li>
-            <li><i class="uil uil-check-circle"></i><span>B2B Marketing Specialist</span></li>
-            <li><i class="uil uil-check-circle"></i><span>Event / Field Marketing Specialist</span></li>
-            <li><i class="uil uil-check-circle"></i><span>Product Marketing Coordinator / Associate</span></li>
+        <div class="what">
+          <p>Built the company’s marketing foundation: external messaging, product collateral, WeChat, short-form video, events and internal documentation.</p>
+          <details class="more"><summary>Details</summary>
+            <ul><li>Built the core marketing communications infrastructure from the ground up, standardizing external messaging and coordinating across Product, Sales, Delivery/Consulting, Design and external vendors.</li><li>Developed product one-pagers, website copy and product-line messaging to improve consistency in customer-facing and sales enablement materials.</li><li>Owned content planning and operations for the WeChat Official Account, setting content pillars, editorial workflows and a publishing cadence, and producing 50+ posts.</li><li>Supported a short-form video channel through topic development, scripting, production coordination and release of 10 videos.</li><li>Planned and executed 5 tradeshow and expo programs: timelines, collateral, vendors, onsite operations, post-event communications and recaps.</li><li>Created a centralized internal knowledge base for brand, product and event assets.</li></ul>
+          </details>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when"><time>May 2021</time> – <time>May 2022</time></p>
+        <div class="who">
+          <h4>Communications Intern</h4>
+          <p class="org">Shanghai Yicai Foundation<small>Shanghai, China</small></p>
+        </div>
+        <div class="what">
+          <p>Multi-platform communications, content distribution and offline event support for the foundation’s programs.</p>
+          <details class="more"><summary>Details</summary>
+            <ul><li>Managed content distribution across WeChat, Weibo, Xiaohongshu and the organization’s website, adapting promotional messaging to each platform and audience.</li><li>Supported offline event planning and execution, including preparation, media archives and cross-department coordination.</li><li>Assisted with meeting coordination and process improvements to make team communication more efficient.</li></ul>
+          </details>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when"><time>Sep 2020</time> – <time>Dec 2020</time></p>
+        <div class="who">
+          <h4>Marketing Intern</h4>
+          <p class="org">Abbott (Shanghai) Trading Co., Ltd.<small>Shanghai, China</small></p>
+        </div>
+        <div class="what">
+          <p>Market and competitor research, consumer insights, and coordination with vendors and internal teams.</p>
+          <details class="more"><summary>Details</summary>
+            <ul><li>Conducted market and competitor research and summarized consumer insights to support marketing strategy and advertising planning.</li><li>Coordinated with Finance, Procurement and vendors to track marketing payment workflows, and supported agency and partner relationships.</li></ul>
+          </details>
+        </div>
+      </article>
+    </div>
+    <div class="stack"><h3 class="sub">Education</h3>
+      <article class="row edu">
+        <p class="when"><time>Sep 2022</time> – <time>Jun 2024</time></p>
+        <div class="who"><h4>M.S. in Integrated Marketing</h4></div>
+        <div class="what"><p class="org">New York University<small>New York, NY</small></p></div>
+      </article>
+      <article class="row edu">
+        <p class="when"><time>Sep 2018</time> – <time>Jun 2022</time></p>
+        <div class="who"><h4>B.S. in Building Environment and Energy Engineering</h4></div>
+        <div class="what"><p class="org">Aston University<small>Birmingham, UK</small></p></div>
+      </article>
+    </div>
+    <div class="stack" id="selected"><h3 class="sub">Selected work <span>Four cases, written up in plain text</span></h3>
+      <article class="case">
+        <p class="no">01</p>
+        <div class="ttl">
+          <h4><a href="marketing-infrastructure/">Marketing Infrastructure Buildout</a></h4>
+          <span class="tag">B2B communications</span>
+        </div>
+        <div class="sum">
+          <p>Built and organized the marketing foundation for a B2B company: messaging, collateral, website copy and an internal knowledge base.</p>
+          <ul class="proof" aria-label="Evidence"><li>Company overview and product one-pagers</li><li>Website product copy</li><li>Shared asset and knowledge base</li></ul>
+          <span class="go" aria-hidden="true">Read the case <span class="arr">→</span></span>
+        </div>
+      </article>
+      <article class="case">
+        <p class="no">02</p>
+        <div class="ttl">
+          <h4><a href="owned-media/">Owned Media &amp; Content Operations</a></h4>
+          <span class="tag">Content marketing</span>
+        </div>
+        <div class="sum">
+          <p>Ran the WeChat Official Account and supported a short-form video channel for the same company.</p>
+          <ul class="proof" aria-label="Evidence"><li>50+ WeChat posts (owned)</li><li>10 short-form videos (supported)</li></ul>
+          <span class="go" aria-hidden="true">Read the case <span class="arr">→</span></span>
+        </div>
+      </article>
+      <article class="case">
+        <p class="no">03</p>
+        <div class="ttl">
+          <h4><a href="tradeshow-expo/">Tradeshow &amp; Expo Marketing</a></h4>
+          <span class="tag">Event marketing</span>
+        </div>
+        <div class="sum">
+          <p>Planned and executed tradeshow and expo programs, from timelines and collateral to onsite operations and follow-up.</p>
+          <ul class="proof" aria-label="Evidence"><li>5 programs planned and executed</li></ul>
+          <span class="go" aria-hidden="true">Read the case <span class="arr">→</span></span>
+        </div>
+      </article>
+      <article class="case">
+        <p class="no">04</p>
+        <div class="ttl">
+          <h4><a href="forum-events/">UN Youth Forum Side Event / Clermont Forum</a></h4>
+          <span class="tag">Event operations, New York</span>
+        </div>
+        <div class="sum">
+          <p>Supported operations for international forum events held in New York.</p>
+          <ul class="proof" aria-label="Evidence"><li>800+ attendees</li><li>5+ media outlets per event</li></ul>
+          <span class="go" aria-hidden="true">Read the case <span class="arr">→</span></span>
+        </div>
+      </article>
+    </div>
+    <div class="stack"><h3 class="sub">Skills &amp; languages</h3>
+      <div class="skills" style="margin-top:28px">
+        <section><h4>Marketing &amp; communications</h4><ul><li>Marketing communications</li><li>B2B marketing</li><li>Content marketing</li><li>Product collateral</li><li>Sales enablement</li><li>Event &amp; tradeshow marketing</li><li>Social media operations</li><li>Short-form video planning</li><li>Market &amp; competitor research</li><li>Cross-functional coordination</li><li>Vendor &amp; agency coordination</li><li>Knowledge bases &amp; documentation</li></ul></section>
+        <section><h4>Tools</h4><ul><li>Excel</li><li>PowerPoint</li><li>Word</li><li>SQL</li><li>SPSS</li><li>SAS</li></ul></section>
+        <section><h4>Languages</h4><ul><li>Mandarin Chinese (native)</li><li>English (professional working proficiency)</li></ul></section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section interests" id="interests" aria-labelledby="int-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow"><span class="ast" aria-hidden="true">*</span>Side notes</p><h2 class="big" id="int-h">Outside of work</h2></div>
+    <div class="grid int-grid">
+      <div class="int-card">
+        <p class="label">Akiii Studio</p>
+        <h3>Photography</h3>
+          <figure class="preview"><img src="assets/img/travel-sunlit-640.webp" alt="Sunlit historic architecture reflected in still canal water at golden hour." width="640" height="853" loading="lazy" decoding="async"><figcaption>From my travel photos.</figcaption></figure>
+        <p>I used to work as a freelance portrait photographer, mostly shooting with Fujifilm. I like photographing people and places.</p>
+        <a class="text-link" href="https://www.instagram.com/akiii_studios/" target="_blank" rel="noopener noreferrer">@akiii_studios on Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <div class="int-card">
+        <p class="label">Unnecessary Club</p>
+        <h3>Little games for life’s side quests</h3>
+        <p>A collection of small interactive experiments, made with AI-assisted tools and a lot of curiosity.</p>
+        <a class="text-link" href="https://unnecessaryclub.itch.io/" target="_blank" rel="noopener noreferrer">Visit Unnecessary Club <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        <details class="more games-list-wrap" style="margin-top:1.4rem"><summary>The five games</summary>
+          <ul class="games-list">
+              <li><h4>The Mystery Jar</h4>
+                <p>Open shells, arrange pearl jewelry, and keep your favorite pieces in a tiny antique atelier.</p><p class="why">I wanted to recreate the small pleasure of discovering something beautiful by chance.</p></li>
+              <li><h4>Night Shift Club</h4>
+                <p>Follow a cat through its after-dark life, take odd jobs, and see how your choices change its little story.</p><p class="why">I liked the idea of an entire little world waking up after everyone else goes to sleep.</p></li>
+              <li><h4>Unbox a Potato!</h4>
+                <p>Open a blind bag, collect oddly shaped potatoes, and read their questionable résumés.</p><p class="why">I wanted to see whether the fun of collecting could make something as ordinary as a potato feel special.</p></li>
+              <li><h4><a href="https://unnecessaryclub.itch.io/off-script-the-plus-one" target="_blank" rel="noopener noreferrer">Off Script / The Plus One<span class="sr-only"> (opens in a new tab)</span></a></h4>
+                <p>Play a fake date at a coastal wedding, improvise a cover story, reply to messages, and navigate awkward relationships.</p><p class="why">I’ve enjoyed choice-based romance games, and wanted to explore what happens when the player can go off script instead of simply choosing the “right” answer.</p><p class="note">Scripted interactive fiction; writing, translation, code and imagery made with AI assistance.</p></li>
+              <li><h4>Earth Guest</h4>
+                <p>Receive tiny quests from fictional visitors, try small real-life activities, or imagine the detour first.</p><p class="why">I liked the idea of making ordinary days feel a little less ordinary, without needing a big adventure.</p></li>
           </ul>
-        </aside>
+        </details>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="stats">
-      <div class="stats-grid container">
-        <div class="stat"><strong>50+</strong><span>WeChat posts across product, industry, and event topics</span></div>
-        <div class="stat"><strong>10</strong><span>short-form videos supported from topic development through release</span></div>
-        <div class="stat"><strong>5</strong><span>tradeshow and expo programs planned and executed</span></div>
-        <div class="stat"><strong>800+</strong><span>attendees at New York forum events supported through operations</span></div>
+<section class="contact on-cobalt" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <p class="eyebrow"><span class="ast" aria-hidden="true">*</span>Contact</p>
+    <h2 id="contact-h">Say hello.</h2>
+    <div class="grid">
+      <p class="contact-copy">Happy to talk about marketing, creative projects, or an interesting idea.</p>
+      <div class="contact-links">
+        <a class="mail" href="mailto:yukiu77@163.com">yukiu77@163.com</a>
+        <p class="copy-line"><button class="copy-btn" type="button" data-copy="yukiu77@163.com" data-label="Email address">Copy email address</button></p>
+        <ul>
+          <li><span class="k">Résumé</span><a href="print/">One-page résumé</a><span></span></li>
+          <li><span class="k">Instagram</span>
+            <a href="https://www.instagram.com/akiii_studios/" target="_blank" rel="noopener noreferrer">@akiii_studios<span class="sr-only"> (opens in a new tab)</span></a>
+            <span></span></li>
+          <li><span class="k">Xiaohongshu (RED)</span>
+            <span lang="zh-Hans" id="xhs">kiki果汁儿</span>
+            <button class="copy-btn" type="button" data-copy="kiki果汁儿" data-label="Xiaohongshu (RED) handle">Copy</button></li>
+        </ul>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="split container">
-        <div>
-          <div class="eyebrow">About</div>
-          <h2 class="section-title">A cross-functional marketer who connects messaging with execution.</h2>
-          <p class="section-subtitle">My work sits at the intersection of communications, content, sales support, and event execution. I turn complex product, brand, and event information into clear messaging, customer-facing materials, repeatable workflows, and campaigns that teams can use.</p>
-        </div>
-        <div class="value-grid">
-          <div class="value-card"><i class="uil uil-document-layout-left"></i><h3>Messaging & collateral</h3><p>Company overviews, product one-pagers, website copy, product-line messaging, and sales enablement materials.</p></div>
-          <div class="value-card"><i class="uil uil-megaphone"></i><h3>Content operations</h3><p>Content pillars, editorial workflows, publishing cadence, WeChat operations, and short-form video planning.</p></div>
-          <div class="value-card"><i class="uil uil-calendar-alt"></i><h3>Event marketing</h3><p>Event planning, collateral production, vendor coordination, onsite operations, and post-event communications.</p></div>
-          <div class="value-card"><i class="uil uil-folder-network"></i><h3>Marketing systems</h3><p>Knowledge bases, asset organization, documentation, workflow standardization, and cross-team material reuse.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="eyebrow">Experience</div>
-        <h2 class="section-title">Professional background</h2>
-        <p class="section-subtitle">Experience across B2B marketing communications, content operations, event marketing, market research, and cross-functional stakeholder coordination.</p>
-        <div class="timeline" style="margin-top:34px">
-          <article class="timeline-item"><div class="time">Nov 2024 – Jul 2025</div><div><h3>Marketing Specialist</h3><p class="company">ShareE Co., Ltd. · Shanghai, China</p><ul><li>Built the company's core marketing communications infrastructure from the ground up, standardizing external messaging and coordinating across Product, Sales, Delivery/Consulting, Design, and external vendors.</li><li>Developed product one-pagers, website copy, product-line messaging, and other sales enablement materials to improve consistency across customer-facing communications.</li><li>Owned content planning and operations for the WeChat Official Account, establishing content pillars, editorial workflows, and publishing cadence while producing 50+ posts.</li><li>Supported the launch of a short-form video channel through topic development, scripting, production coordination, and release of 10 videos.</li><li>Planned and executed 5 tradeshow and expo programs, managing timelines, collateral production, vendors, onsite operations, post-event communications, and campaign recaps.</li><li>Created a centralized internal knowledge base for brand, product, and event assets, improving documentation, asset reuse, and cross-functional collaboration.</li></ul></div></article>
-          <article class="timeline-item"><div class="time">May 2021 – May 2022</div><div><h3>Communications Intern</h3><p class="company">Shanghai Yicai Foundation · Shanghai, China</p><ul><li>Managed multi-platform content distribution across WeChat, Weibo, Xiaohongshu, and the organization's website, adapting promotional messaging to different audiences and channels.</li><li>Supported offline event execution, content and media asset management, cross-functional coordination, and communications workflow optimization.</li></ul></div></article>
-          <article class="timeline-item"><div class="time">Sep 2020 – Dec 2020</div><div><h3>Marketing Intern</h3><p class="company">Abbott (Shanghai) Trading Co., Ltd. · Shanghai, China</p><ul><li>Conducted market and competitor research and synthesized consumer insights to support marketing strategy and advertising planning.</li><li>Coordinated with Finance, Procurement, vendors, agencies, and external partners to track marketing payment workflows and support campaign execution.</li></ul></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="eyebrow">Selected work</div>
-        <h2 class="section-title">Selected marketing projects</h2>
-        <p class="section-subtitle">A few representative examples showing how I approach messaging, content operations, event execution, and cross-functional marketing work.</p>
-        <div class="case-grid">
-          <article class="case"><div class="case-head"><div><span class="case-number">01</span><h3>Marketing Infrastructure Buildout</h3></div><span class="case-tag">B2B communications</span></div><div class="case-cols"><div><h4>Need</h4><p>The company needed clearer external messaging, more consistent product materials, and a reusable marketing workflow to support sales and public communications.</p></div><div><h4>Work</h4><ul><li>Standardized company and product messaging.</li><li>Created one-pagers, website copy, and product collateral.</li><li>Aligned materials across Product, Sales, Delivery/Consulting, and Design.</li><li>Built internal asset and documentation systems.</li></ul></div><div><h4>Value</h4><p>Improved consistency across customer-facing materials and created a stronger foundation for sales enablement and future marketing execution.</p></div></div></article>
-          <article class="case"><div class="case-head"><div><span class="case-number">02</span><h3>Owned Media: WeChat & Short-Form Video</h3></div><span class="case-tag">Content marketing</span></div><div class="case-cols"><div><h4>Need</h4><p>The company needed repeatable owned-media channels for product, industry, and event communications.</p></div><div><h4>Work</h4><ul><li>Defined content pillars and editorial structure.</li><li>Established publishing workflows and cadence.</li><li>Produced 50+ WeChat posts.</li><li>Supported topic development, scripting, production coordination, and release of 10 videos.</li></ul></div><div><h4>Value</h4><p>Created a repeatable content operating model and expanded the company's digital communication channels beyond static sales collateral.</p></div></div></article>
-          <article class="case"><div class="case-head"><div><span class="case-number">03</span><h3>Tradeshow & Expo Marketing</h3></div><span class="case-tag">Event marketing</span></div><div class="case-cols"><div><h4>Need</h4><p>Multiple exhibition programs required coordinated timelines, consistent collateral, vendor management, onsite execution, and follow-up communications.</p></div><div><h4>Work</h4><ul><li>Built event plans and timelines.</li><li>Coordinated design and vendor production.</li><li>Prepared booth and promotional materials.</li><li>Managed onsite execution and post-event recaps.</li></ul></div><div><h4>Value</h4><p>Delivered 5 tradeshow and expo programs while documenting reusable workflows for future event marketing.</p></div></div></article>
-          <article class="case"><div class="case-head"><div><span class="case-number">04</span><h3>UN Youth Forum Side Event / Clermont Forum</h3></div><span class="case-tag">U.S. event operations</span></div><div class="case-cols"><div><h4>Need</h4><p>New York-based international forum events required agenda planning, stakeholder coordination, budget support, staffing, and smooth onsite execution.</p></div><div><h4>Work</h4><ul><li>Supported event strategy, agenda, and budget planning.</li><li>Coordinated experts, scholars, and external representatives.</li><li>Led onsite staffing coordination and issue resolution.</li><li>Supported media-facing and post-event communications.</li></ul></div><div><h4>Value</h4><p>Supported events with 800+ attendees and coverage from 5+ media outlets per event.</p></div></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="eyebrow">Skills</div>
-        <h2 class="section-title">Marketing skills & tools</h2>
-        <p class="section-subtitle">A practical mix of communications, content, event execution, stakeholder management, and analytical tools.</p>
-        <div class="skills-wrap">
-          <div class="skill-box"><h3>Marketing & communications</h3><div class="skill-tags"><span>Marketing Communications</span><span>B2B Marketing</span><span>Content Marketing</span><span>Product Marketing Collateral</span><span>Sales Enablement</span><span>Event & Tradeshow Marketing</span><span>Social Media Operations</span><span>Short-Form Video Planning</span><span>Market & Competitor Research</span><span>Cross-functional Stakeholder Management</span><span>Vendor & Agency Coordination</span><span>Knowledge Base & Documentation</span></div></div>
-          <div class="skill-box"><h3>Tools & analytics</h3><div class="skill-tags"><span>Microsoft Excel</span><span>PowerPoint</span><span>Word</span><span>SQL</span><span>SPSS</span><span>SAS</span><span>Content Calendar Planning</span><span>Marketing Asset Management</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="education">
-      <div class="container">
-        <div class="eyebrow">Education</div>
-        <h2 class="section-title">Education</h2>
-        <div class="education-grid">
-          <div class="edu"><h3>M.S. in Integrated Marketing</h3><p>New York University · New York, NY · 2024</p></div>
-          <div class="edu"><h3>B.S. in Building Environment and Energy Engineering</h3><p>Aston University · Birmingham, UK · 2022</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container cta">
-        <div><div class="eyebrow" style="color:#9bd3cf">Contact</div><h2>Open to marketing opportunities in the U.S.</h2><p>I am particularly interested in marketing communications, content marketing, B2B marketing, event / field marketing, and product marketing coordinator or associate roles.</p></div>
-        <div class="contact-card"><div class="contact-line"><i class="uil uil-envelope"></i><a href="mailto:yukiu77@163.com">yukiu77@163.com</a></div><div class="contact-line"><i class="uil uil-map-marker"></i><span>Harrison, NJ · New York / New Jersey area</span></div><div class="contact-line"><i class="uil uil-language"></i><span>Mandarin Chinese & English</span></div><a class="btn primary" style="margin-top:14px;width:100%;justify-content:center" href="mailto:yukiu77@163.com">Email Qi <i class="uil uil-arrow-right"></i></a></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container">© Qi You. Marketing portfolio built with GitHub Pages.</div></footer>
-  <a class="top" href="#home" aria-label="Back to top"><i class="uil uil-arrow-up"></i></a>
-  <script>
-    const navToggle=document.getElementById('navToggle');
-    const navLinks=document.getElementById('navLinks');
-    navToggle.addEventListener('click',()=>navLinks.classList.toggle('open'));
-    document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
-  </script>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 Qi You</span>
+    <span>Set in Archivo Black and DM Sans (SIL OFL). No cookies, no trackers.</span>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

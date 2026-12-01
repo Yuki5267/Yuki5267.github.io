@@ -1,0 +1,407 @@
+{
+  "site": {
+    "name": "Qi You",
+    "nickname": "Yuki",
+    "chineseName": "游淇",
+    "url": "https://yuki5267.github.io",
+    "title": "Qi You (Yuki) · Marketing & Communications",
+    "description": "Qi You (Yuki) is a marketing communications professional with an M.S. in Integrated Marketing from NYU and experience in B2B marketing, content, events and sales enablement. New York area.",
+    "location": "New York area",
+    "email": "yukiu77@163.com",
+    "ogImage": "assets/img/og.png"
+  },
+  "hero": {
+    "kicker": "Marketing & communications",
+    "hello": "Hi, I’m Yuki.",
+    "helloAlt": "(Qi You)",
+    "intro": "My background is in marketing and communications. I like figuring out what makes people <span class=\"scribble\">pay attention</span> — and what makes an idea worth sharing.",
+    "meta": "NYU Integrated Marketing · New York area",
+    "ctaPrimary": {
+      "label": "View my work",
+      "href": "#work"
+    },
+    "ctaSecondary": {
+      "label": "Résumé",
+      "href": "print/"
+    },
+    "marginNote": "too many ideas",
+    "sideNoteLabel": "A side note",
+    "sideNote": "Occasionally found behind a camera or down an internet rabbit hole.",
+    "photo": {
+      "alt": "Yuki, in a black beret and scarf, playfully holding up her two braids in front of a sunlit brick-and-tile building, with a blue sky behind.",
+      "src": "assets/img/yuki-hero-820.jpg",
+      "srcset": [
+        {
+          "src": "assets/img/yuki-hero-540.webp",
+          "w": 540
+        },
+        {
+          "src": "assets/img/yuki-hero-820.webp",
+          "w": 820
+        },
+        {
+          "src": "assets/img/yuki-hero-1079.webp",
+          "w": 1079
+        }
+      ],
+      "width": 1079,
+      "height": 1471,
+      "objectPosition": "50% 88%"
+    }
+  },
+  "about": {
+    "paragraphs": [
+      "I studied integrated marketing at NYU and have worked across content, B2B communications and events, in Shanghai and in New York. Most of it comes down to the practical work of turning complicated information into something people can actually understand: a product one-pager, a WeChat article, a booth that explains itself.",
+      "I’m interested in how people respond to messages, brands and experiences, and I work comfortably in Mandarin and English. Outside of work I used to take portraits on a Fujifilm, and I still like following an idea far enough to see what it becomes. This site is a small collection of both."
+    ],
+    "facts": [
+      {
+        "label": "Languages",
+        "value": "Mandarin Chinese (native), English (professional working proficiency)"
+      },
+      {
+        "label": "Focus",
+        "value": "B2B communications, content, events, product messaging, sales enablement"
+      },
+      {
+        "label": "Based",
+        "value": "New York area"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "id": "sharee",
+      "start": "Nov 2024",
+      "end": "Jul 2025",
+      "role": "Marketing Specialist",
+      "org": "ShareE Co., Ltd.",
+      "place": "Shanghai, China",
+      "summary": "Built the company’s marketing foundation: external messaging, product collateral, WeChat, short-form video, events and internal documentation.",
+      "details": [
+        "Built the core marketing communications infrastructure from the ground up, standardizing external messaging and coordinating across Product, Sales, Delivery/Consulting, Design and external vendors.",
+        "Developed product one-pagers, website copy and product-line messaging to improve consistency in customer-facing and sales enablement materials.",
+        "Owned content planning and operations for the WeChat Official Account, setting content pillars, editorial workflows and a publishing cadence, and producing 50+ posts.",
+        "Supported a short-form video channel through topic development, scripting, production coordination and release of 10 videos.",
+        "Planned and executed 5 tradeshow and expo programs: timelines, collateral, vendors, onsite operations, post-event communications and recaps.",
+        "Created a centralized internal knowledge base for brand, product and event assets."
+      ],
+      "resumeDetails": [
+        "Built core marketing infrastructure from scratch and standardized external messaging across company-facing and public-facing materials; coordinated with Product, Sales, Delivery/Consulting, Design and external vendors.",
+        "Created and updated product one-pagers, WeChat articles and website product copy to improve consistency and sales enablement readiness.",
+        "Owned content planning and operations for the WeChat Official Account (content pillars, editorial workflow, publishing cadence); published 50+ posts on product updates, industry topics and events.",
+        "Supported the launch of a short-form video channel through topic development, scripting, production coordination and release of 10 videos.",
+        "Planned and executed 5 tradeshow/expo programs, including timelines, collateral production, vendor coordination, onsite operations and post-event communications.",
+        "Built an internal knowledge base for brand, product and event assets to improve material reuse and cross-team collaboration."
+      ]
+    },
+    {
+      "id": "yicai",
+      "start": "May 2021",
+      "end": "May 2022",
+      "role": "Communications Intern",
+      "org": "Shanghai Yicai Foundation",
+      "place": "Shanghai, China",
+      "summary": "Multi-platform communications, content distribution and offline event support for the foundation’s programs.",
+      "details": [
+        "Managed content distribution across WeChat, Weibo, Xiaohongshu and the organization’s website, adapting promotional messaging to each platform and audience.",
+        "Supported offline event planning and execution, including preparation, media archives and cross-department coordination.",
+        "Assisted with meeting coordination and process improvements to make team communication more efficient."
+      ],
+      "resumeDetails": [
+        "Managed content distribution across WeChat, Weibo, the website and Xiaohongshu; created platform-specific promotional posts for foundation programs.",
+        "Supported offline event planning and execution, including preparation, media archives and cross-department coordination.",
+        "Assisted with meeting coordination and process optimization to improve team communication efficiency."
+      ]
+    },
+    {
+      "id": "abbott",
+      "start": "Sep 2020",
+      "end": "Dec 2020",
+      "role": "Marketing Intern",
+      "org": "Abbott (Shanghai) Trading Co., Ltd.",
+      "place": "Shanghai, China",
+      "summary": "Market and competitor research, consumer insights, and coordination with vendors and internal teams.",
+      "details": [
+        "Conducted market and competitor research and summarized consumer insights to support marketing strategy and advertising planning.",
+        "Coordinated with Finance, Procurement and vendors to track marketing payment workflows, and supported agency and partner relationships."
+      ],
+      "resumeDetails": [
+        "Conducted market and competitor research and summarized consumer insights to support marketing strategy and advertising planning.",
+        "Tracked key steps of the BMP payment workflow and coordinated with Finance, Procurement and vendors to support smooth execution.",
+        "Supported agency and partner relationship management for marketing-related projects."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "start": "Sep 2022",
+      "end": "Jun 2024",
+      "degree": "M.S. in Integrated Marketing",
+      "school": "New York University",
+      "place": "New York, NY",
+      "coursework": "Digital Marketing, Integrated Marketing, Databases, Statistics & Measurement, Analytics & Research."
+    },
+    {
+      "start": "Sep 2018",
+      "end": "Jun 2022",
+      "degree": "B.S. in Building Environment and Energy Engineering",
+      "school": "Aston University",
+      "place": "Birmingham, UK",
+      "coursework": "Marketing, Digital Marketing, Sustainable Marketing, Services Marketing, Marketing Communications, Event Marketing."
+    }
+  ],
+  "skills": [
+    {
+      "label": "Marketing & communications",
+      "items": [
+        "Marketing communications",
+        "B2B marketing",
+        "Content marketing",
+        "Product collateral",
+        "Sales enablement",
+        "Event & tradeshow marketing",
+        "Social media operations",
+        "Short-form video planning",
+        "Market & competitor research",
+        "Cross-functional coordination",
+        "Vendor & agency coordination",
+        "Knowledge bases & documentation"
+      ]
+    },
+    {
+      "label": "Tools",
+      "items": [
+        "Excel",
+        "PowerPoint",
+        "Word",
+        "SQL",
+        "SPSS",
+        "SAS"
+      ]
+    },
+    {
+      "label": "Languages",
+      "items": [
+        "Mandarin Chinese (native)",
+        "English (professional working proficiency)"
+      ]
+    }
+  ],
+  "resumeSummary": "Marketing communications professional with an M.S. in Integrated Marketing from New York University. Experience across B2B marketing, content marketing, events, market research, product messaging and sales enablement, in English and Mandarin Chinese.",
+  "work": [
+    {
+      "slug": "marketing-infrastructure",
+      "title": "Marketing Infrastructure Buildout",
+      "kicker": "B2B communications",
+      "summary": "Built and organized the marketing foundation for a B2B company: messaging, collateral, website copy and an internal knowledge base.",
+      "proof": [
+        "Company overview and product one-pagers",
+        "Website product copy",
+        "Shared asset and knowledge base"
+      ],
+      "context": "The company needed clearer external messaging, more consistent product materials and a more organized marketing workflow to support public communication, sales enablement and cross-functional collaboration.",
+      "role": "As Marketing Specialist, I supported the development of company-facing and public-facing marketing materials and coordinated with Product, Sales, Delivery/Consulting, design and vendor teams.",
+      "actions": [
+        "Built core marketing infrastructure from scratch and standardized external messaging.",
+        "Helped finalize company overview materials for public channels.",
+        "Audited and restructured messaging for existing product lines.",
+        "Created and updated product one-pagers, WeChat articles and website product copy.",
+        "Built an internal knowledge base for brand, product and event assets, and organized reusable workflows."
+      ],
+      "outcome": "Public-facing materials became more consistent, sales enablement was better prepared, and the team had a more organized workflow for future content, product and event marketing.",
+      "skills": [
+        "B2B marketing communications",
+        "Product messaging",
+        "Product collateral",
+        "Sales enablement support",
+        "Cross-functional coordination",
+        "Internal documentation"
+      ]
+    },
+    {
+      "slug": "owned-media",
+      "title": "Owned Media & Content Operations",
+      "kicker": "Content marketing",
+      "summary": "Ran the WeChat Official Account and supported a short-form video channel for the same company.",
+      "proof": [
+        "50+ WeChat posts (owned)",
+        "10 short-form videos (supported)"
+      ],
+      "context": "The company needed repeatable owned-media channels for product, industry and event communication, beyond static sales collateral.",
+      "role": "I owned content planning and operations for the WeChat Official Account. For short-form video, I supported rather than owned the channel: topic development, scripting, production coordination and release.",
+      "actions": [
+        "Defined content pillars and an editorial structure for WeChat.",
+        "Set up the publishing workflow and cadence, and produced 50+ posts across product, industry and event topics.",
+        "Supported topic development, scripting, production coordination and release of 10 short-form videos."
+      ],
+      "outcome": "A repeatable content process and publishing cadence, and digital channels that extended the company’s communication beyond static sales collateral.",
+      "skills": [
+        "Content marketing",
+        "WeChat operations",
+        "Editorial planning",
+        "Short-form video planning"
+      ]
+    },
+    {
+      "slug": "tradeshow-expo",
+      "title": "Tradeshow & Expo Marketing",
+      "kicker": "Event marketing",
+      "summary": "Planned and executed tradeshow and expo programs, from timelines and collateral to onsite operations and follow-up.",
+      "proof": [
+        "5 programs planned and executed"
+      ],
+      "context": "Multiple exhibition programs needed coordinated timelines, consistent collateral, vendor management, onsite execution and follow-up communication.",
+      "role": "I planned and executed each program as the company’s Marketing Specialist, working with design teams and external vendors.",
+      "actions": [
+        "Built event plans and timelines.",
+        "Coordinated design and vendor production.",
+        "Prepared booth and promotional materials.",
+        "Managed onsite execution, post-event communications and campaign recaps."
+      ],
+      "outcome": "Five tradeshow and expo programs delivered, with the workflows documented for future event marketing.",
+      "skills": [
+        "Event & tradeshow marketing",
+        "Vendor coordination",
+        "Collateral production",
+        "Post-event communications"
+      ]
+    },
+    {
+      "slug": "forum-events",
+      "title": "UN Youth Forum Side Event / Clermont Forum",
+      "kicker": "Event operations, New York",
+      "summary": "Supported operations for international forum events held in New York.",
+      "proof": [
+        "800+ attendees",
+        "5+ media outlets per event"
+      ],
+      "context": "New York-based international forum events needed agenda planning, stakeholder coordination, budget support, staffing and smooth onsite execution.",
+      "role": "I supported the operations of these events, including onsite staffing coordination.",
+      "actions": [
+        "Supported event strategy, agenda and budget planning.",
+        "Coordinated experts, scholars and external representatives.",
+        "Led onsite staffing coordination and issue resolution.",
+        "Supported media-facing and post-event communications."
+      ],
+      "outcome": "The events I supported drew 800+ attendees and coverage from 5+ media outlets per event.",
+      "skills": [
+        "Event operations",
+        "Stakeholder coordination",
+        "Onsite team coordination",
+        "Media-facing communications"
+      ]
+    }
+  ],
+  "interests": {
+    "kicker": "Side notes",
+    "title": "Outside of work",
+    "photography": {
+      "label": "Akiii Studio",
+      "title": "Photography",
+      "copy": "I used to work as a freelance portrait photographer, mostly shooting with Fujifilm. I like photographing people and places.",
+      "instagram": {
+        "handle": "@akiii_studios",
+        "url": "https://www.instagram.com/akiii_studios/"
+      },
+      "gallery": [
+        {
+          "id": "flowers",
+          "approved": false,
+          "thumb": "private/photography/flowers-640.webp",
+          "full": "private/photography/flowers-1152.webp",
+          "w": 1152,
+          "h": 2048,
+          "alt": "A portrait seen through glass, with layered reflections and an orange-and-white bouquet."
+        },
+        {
+          "id": "street",
+          "approved": false,
+          "thumb": "private/photography/street-640.webp",
+          "full": "private/photography/street-1400.webp",
+          "w": 1400,
+          "h": 1400,
+          "alt": "A black-and-white street portrait triptych."
+        },
+        {
+          "id": "autumn",
+          "approved": false,
+          "thumb": "private/photography/autumn-640.webp",
+          "full": "private/photography/autumn-1152.webp",
+          "w": 1152,
+          "h": 2048,
+          "alt": "A portrait under golden autumn trees."
+        },
+        {
+          "id": "waterfront",
+          "approved": false,
+          "thumb": "private/photography/waterfront-640.webp",
+          "full": "private/photography/waterfront-1400.webp",
+          "w": 1400,
+          "h": 1868,
+          "alt": "A portrait in a dark cap beside the water, with a city skyline behind."
+        }
+      ],
+      "preview": {
+        "thumb": "assets/img/travel-sunlit-640.webp",
+        "full": "assets/img/travel-sunlit-960.webp",
+        "w": 960,
+        "h": 1280,
+        "alt": "Sunlit historic architecture reflected in still canal water at golden hour.",
+        "caption": "From my travel photos."
+      }
+    },
+    "games": {
+      "label": "Unnecessary Club",
+      "title": "Little games for life’s side quests",
+      "copy": "A collection of small interactive experiments, made with AI-assisted tools and a lot of curiosity.",
+      "url": "https://unnecessaryclub.itch.io/",
+      "listLabel": "The five games",
+      "items": [
+        {
+          "title": "The Mystery Jar",
+          "desc": "Open shells, arrange pearl jewelry, and keep your favorite pieces in a tiny antique atelier.",
+          "why": "I wanted to recreate the small pleasure of discovering something beautiful by chance."
+        },
+        {
+          "title": "Night Shift Club",
+          "desc": "Follow a cat through its after-dark life, take odd jobs, and see how your choices change its little story.",
+          "why": "I liked the idea of an entire little world waking up after everyone else goes to sleep."
+        },
+        {
+          "title": "Unbox a Potato!",
+          "desc": "Open a blind bag, collect oddly shaped potatoes, and read their questionable résumés.",
+          "why": "I wanted to see whether the fun of collecting could make something as ordinary as a potato feel special."
+        },
+        {
+          "title": "Off Script / The Plus One",
+          "desc": "Play a fake date at a coastal wedding, improvise a cover story, reply to messages, and navigate awkward relationships.",
+          "why": "I’ve enjoyed choice-based romance games, and wanted to explore what happens when the player can go off script instead of simply choosing the “right” answer.",
+          "url": "https://unnecessaryclub.itch.io/off-script-the-plus-one",
+          "note": "Scripted interactive fiction; writing, translation, code and imagery made with AI assistance."
+        },
+        {
+          "title": "Earth Guest",
+          "desc": "Receive tiny quests from fictional visitors, try small real-life activities, or imagine the detour first.",
+          "why": "I liked the idea of making ordinary days feel a little less ordinary, without needing a big adventure."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Say hello.",
+    "copy": "Happy to talk about marketing, creative projects, or an interesting idea.",
+    "elsewhere": [
+      {
+        "label": "Instagram",
+        "value": "@akiii_studios",
+        "url": "https://www.instagram.com/akiii_studios/"
+      },
+      {
+        "label": "Xiaohongshu (RED)",
+        "value": "kiki果汁儿",
+        "copy": true
+      }
+    ]
+  }
+}
